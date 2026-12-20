@@ -1,7 +1,11 @@
 # Skyline Rings
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/jojo1233218888/skyline-rings/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/jojo1233218888/skyline-rings/reward.svg)
+
 A tiny single-file flight game built for the make.fun bounty
-"Make the best flight game" (https://make.fun/bounty/best-flight-game-20261219-1200).
+[Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
 
 Fly a chase-camera plane over procedurally generated terrain, a river and a
 runway, and thread 14 glowing rings before the clock runs out. Each ring adds
