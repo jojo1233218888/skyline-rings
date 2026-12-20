@@ -1,0 +1,8 @@
+{
+  "name": "skyline-rings",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skyline Rings — a tiny offline flight game for the make.fun best flight game bounty.",
+  "dependencies": {}
+}
